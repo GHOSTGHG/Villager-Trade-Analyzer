@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "villager-trade-analyzer",
+	"version": "${version}",
+	"name": "Villager Trade Analyzer",
+	"description": "A Fabric mod foundation for analyzing and comparing villager trades.",
+	"authors": [
+		"GHOSTGHG"
+	],
+	"contact": {
+		"sources": "https://github.com/GHOSTGHG/Villager-Trade-Analyzer"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/villager-trade-analyzer/icon.png",
+	"environment": "*",
+	"mixins": [
+		"villager-trade-analyzer.mixins.json"
+	],
+	"entrypoints": {
+		"main": [
+			"com.ghostghg.villagertradeanalyzer.VillagerTradeAnalyzer"
+		],
+		"client": [
+			"com.ghostghg.villagertradeanalyzer.client.VillagerTradeAnalyzerClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

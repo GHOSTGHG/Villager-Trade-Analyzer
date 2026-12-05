@@ -1,0 +1,3946 @@
+{
+    "source":  "https://minecraft.wiki/w/Trading",
+    "sourceDataset":  "https://minecraft.wiki/w/Special:Bucket/Trade",
+    "sourceLicense":  "CC BY-NC-SA 3.0",
+    "trades":  [
+                   {
+                       "profession":  "Librarian",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  24,
+                                                           "max":  24
+                                                       },
+                                          "wikiItem":  "Paper"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Librarian",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  9,
+                                                           "max":  9
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Bookshelf"
+                                  }
+                   },
+                   {
+                       "profession":  "Librarian",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  5,
+                                                           "max":  64
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      },
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Book"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Enchanted Book"
+                                  }
+                   },
+                   {
+                       "profession":  "Librarian",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  4,
+                                                           "max":  4
+                                                       },
+                                          "wikiItem":  "Book"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Librarian",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Lantern"
+                                  }
+                   },
+                   {
+                       "profession":  "Librarian",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  5,
+                                                           "max":  64
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      },
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Book"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Enchanted Book"
+                                  }
+                   },
+                   {
+                       "profession":  "Librarian",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  5,
+                                                           "max":  5
+                                                       },
+                                          "wikiItem":  "Ink Sac"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Librarian",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  4,
+                                                       "max":  4
+                                                   },
+                                      "wikiItem":  "Glass"
+                                  }
+                   },
+                   {
+                       "profession":  "Librarian",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  5,
+                                                           "max":  64
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      },
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Book"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Enchanted Book"
+                                  }
+                   },
+                   {
+                       "profession":  "Librarian",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Book and Quill"
+                                      },
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Book and Quill"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Librarian",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  4,
+                                                           "max":  4
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Compass"
+                                  }
+                   },
+                   {
+                       "profession":  "Librarian",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  5,
+                                                           "max":  5
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Clock"
+                                  }
+                   },
+                   {
+                       "profession":  "Librarian",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  5,
+                                                           "max":  64
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      },
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Book"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Enchanted Book"
+                                  }
+                   },
+                   {
+                       "profession":  "Librarian",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  3,
+                                                           "max":  3
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Master",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Red Candle"
+                                  }
+                   },
+                   {
+                       "profession":  "Librarian",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  3,
+                                                           "max":  3
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Master",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Yellow Candle"
+                                  }
+                   },
+                   {
+                       "profession":  "Farmer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  20,
+                                                           "max":  20
+                                                       },
+                                          "wikiItem":  "Wheat"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Farmer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  26,
+                                                           "max":  26
+                                                       },
+                                          "wikiItem":  "Potato"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Farmer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  22,
+                                                           "max":  22
+                                                       },
+                                          "wikiItem":  "Carrot"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Farmer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  15,
+                                                           "max":  15
+                                                       },
+                                          "wikiItem":  "Beetroot"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Farmer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  6,
+                                                       "max":  6
+                                                   },
+                                      "wikiItem":  "Bread"
+                                  }
+                   },
+                   {
+                       "profession":  "Farmer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  6,
+                                                           "max":  6
+                                                       },
+                                          "wikiItem":  "Pumpkin"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Farmer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  4,
+                                                       "max":  4
+                                                   },
+                                      "wikiItem":  "Pumpkin Pie"
+                                  }
+                   },
+                   {
+                       "profession":  "Farmer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  4,
+                                                       "max":  4
+                                                   },
+                                      "wikiItem":  "Apple"
+                                  }
+                   },
+                   {
+                       "profession":  "Farmer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  4,
+                                                           "max":  4
+                                                       },
+                                          "wikiItem":  "Melon"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Farmer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  3,
+                                                           "max":  3
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  18,
+                                                       "max":  18
+                                                   },
+                                      "wikiItem":  "Cookie"
+                                  }
+                   },
+                   {
+                       "profession":  "Farmer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Suspicious Stew"
+                                  }
+                   },
+                   {
+                       "profession":  "Farmer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Cake"
+                                  }
+                   },
+                   {
+                       "profession":  "Farmer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  3,
+                                                           "max":  3
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Master",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  3,
+                                                       "max":  3
+                                                   },
+                                      "wikiItem":  "Golden Carrot"
+                                  }
+                   },
+                   {
+                       "profession":  "Farmer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  4,
+                                                           "max":  4
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Master",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  3,
+                                                       "max":  3
+                                                   },
+                                      "wikiItem":  "Glistering Melon Slice"
+                                  }
+                   },
+                   {
+                       "profession":  "Butcher",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  14,
+                                                           "max":  14
+                                                       },
+                                          "wikiItem":  "Raw Chicken"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Butcher",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  4,
+                                                           "max":  4
+                                                       },
+                                          "wikiItem":  "Raw Rabbit"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Butcher",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  7,
+                                                           "max":  7
+                                                       },
+                                          "wikiItem":  "Raw Porkchop"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Butcher",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Rabbit Stew"
+                                  }
+                   },
+                   {
+                       "profession":  "Butcher",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  15,
+                                                           "max":  15
+                                                       },
+                                          "wikiItem":  "Coal"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Butcher",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  8,
+                                                       "max":  8
+                                                   },
+                                      "wikiItem":  "Cooked Chicken"
+                                  }
+                   },
+                   {
+                       "profession":  "Butcher",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  5,
+                                                       "max":  5
+                                                   },
+                                      "wikiItem":  "Cooked Porkchop"
+                                  }
+                   },
+                   {
+                       "profession":  "Butcher",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  10,
+                                                           "max":  10
+                                                       },
+                                          "wikiItem":  "Raw Beef"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Butcher",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  7,
+                                                           "max":  7
+                                                       },
+                                          "wikiItem":  "Raw Mutton"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Butcher",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  10,
+                                                           "max":  10
+                                                       },
+                                          "wikiItem":  "Dried Kelp Block"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Butcher",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  10,
+                                                           "max":  10
+                                                       },
+                                          "wikiItem":  "Sweet Berries"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Master",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Cleric",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  32,
+                                                           "max":  32
+                                                       },
+                                          "wikiItem":  "Rotten Flesh"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Cleric",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  2,
+                                                       "max":  2
+                                                   },
+                                      "wikiItem":  "Redstone Dust"
+                                  }
+                   },
+                   {
+                       "profession":  "Cleric",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  3,
+                                                           "max":  3
+                                                       },
+                                          "wikiItem":  "Gold Ingot"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Cleric",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Lapis Lazuli"
+                                  }
+                   },
+                   {
+                       "profession":  "Cleric",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  2,
+                                                           "max":  2
+                                                       },
+                                          "wikiItem":  "Rabbit\u0027s Foot"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Cleric",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  4,
+                                                           "max":  4
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Glowstone"
+                                  }
+                   },
+                   {
+                       "profession":  "Cleric",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  4,
+                                                           "max":  4
+                                                       },
+                                          "wikiItem":  "Turtle Scute"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Cleric",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  9,
+                                                           "max":  9
+                                                       },
+                                          "wikiItem":  "Glass Bottle"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Cleric",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  5,
+                                                           "max":  5
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Ender Pearl"
+                                  }
+                   },
+                   {
+                       "profession":  "Cleric",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  22,
+                                                           "max":  22
+                                                       },
+                                          "wikiItem":  "Nether Wart"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Master",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Cleric",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  3,
+                                                           "max":  3
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Master",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Bottle o\u0027 Enchanting"
+                                  }
+                   },
+                   {
+                       "profession":  "Fletcher",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  32,
+                                                           "max":  32
+                                                       },
+                                          "wikiItem":  "Stick"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Fletcher",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  16,
+                                                       "max":  16
+                                                   },
+                                      "wikiItem":  "Arrow"
+                                  }
+                   },
+                   {
+                       "profession":  "Fletcher",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  10,
+                                                           "max":  10
+                                                       },
+                                          "wikiItem":  "Gravel"
+                                      },
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  10,
+                                                       "max":  10
+                                                   },
+                                      "wikiItem":  "Flint"
+                                  }
+                   },
+                   {
+                       "profession":  "Fletcher",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  26,
+                                                           "max":  26
+                                                       },
+                                          "wikiItem":  "Flint"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Fletcher",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  2,
+                                                           "max":  2
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Bow"
+                                  }
+                   },
+                   {
+                       "profession":  "Fletcher",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  14,
+                                                           "max":  14
+                                                       },
+                                          "wikiItem":  "String"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Fletcher",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  3,
+                                                           "max":  3
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Crossbow"
+                                  }
+                   },
+                   {
+                       "profession":  "Fletcher",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  24,
+                                                           "max":  24
+                                                       },
+                                          "wikiItem":  "Feather"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Fletcher",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  7,
+                                                           "max":  21
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Enchanted Bow"
+                                  }
+                   },
+                   {
+                       "profession":  "Fletcher",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  8,
+                                                           "max":  8
+                                                       },
+                                          "wikiItem":  "Tripwire Hook"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Master",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Fletcher",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  8,
+                                                           "max":  22
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Master",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Enchanted Crossbow"
+                                  }
+                   },
+                   {
+                       "profession":  "Fletcher",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  2,
+                                                           "max":  2
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      },
+                                      {
+                                          "quantity":  {
+                                                           "min":  5,
+                                                           "max":  5
+                                                       },
+                                          "wikiItem":  "Arrow"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Master",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  5,
+                                                       "max":  5
+                                                   },
+                                      "wikiItem":  "Tipped Arrow"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  18,
+                                                           "max":  18
+                                                       },
+                                          "wikiItem":  "White Wool"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  18,
+                                                           "max":  18
+                                                       },
+                                          "wikiItem":  "Brown Wool"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  18,
+                                                           "max":  18
+                                                       },
+                                          "wikiItem":  "Black Wool"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  18,
+                                                           "max":  18
+                                                       },
+                                          "wikiItem":  "Gray Wool"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  2,
+                                                           "max":  2
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Shears"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  12,
+                                                           "max":  12
+                                                       },
+                                          "wikiItem":  "White Dye"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  12,
+                                                           "max":  12
+                                                       },
+                                          "wikiItem":  "Gray Dye"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  12,
+                                                           "max":  12
+                                                       },
+                                          "wikiItem":  "Black Dye"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  12,
+                                                           "max":  12
+                                                       },
+                                          "wikiItem":  "Light Blue Dye"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  12,
+                                                           "max":  12
+                                                       },
+                                          "wikiItem":  "Lime Dye"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Any color Wool"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  4,
+                                                       "max":  4
+                                                   },
+                                      "wikiItem":  "Any color Carpet"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  12,
+                                                           "max":  12
+                                                       },
+                                          "wikiItem":  "Yellow Dye"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  12,
+                                                           "max":  12
+                                                       },
+                                          "wikiItem":  "Light Gray Dye"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  12,
+                                                           "max":  12
+                                                       },
+                                          "wikiItem":  "Orange Dye"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  12,
+                                                           "max":  12
+                                                       },
+                                          "wikiItem":  "Red Dye"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  12,
+                                                           "max":  12
+                                                       },
+                                          "wikiItem":  "Pink Dye"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  3,
+                                                           "max":  3
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Any color Bed"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  12,
+                                                           "max":  12
+                                                       },
+                                          "wikiItem":  "Brown Dye"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  12,
+                                                           "max":  12
+                                                       },
+                                          "wikiItem":  "Purple Dye"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  12,
+                                                           "max":  12
+                                                       },
+                                          "wikiItem":  "Blue Dye"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  12,
+                                                           "max":  12
+                                                       },
+                                          "wikiItem":  "Green Dye"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  12,
+                                                           "max":  12
+                                                       },
+                                          "wikiItem":  "Magenta Dye"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  12,
+                                                           "max":  12
+                                                       },
+                                          "wikiItem":  "Cyan Dye"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  3,
+                                                           "max":  3
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Any color Banner"
+                                  }
+                   },
+                   {
+                       "profession":  "Shepherd",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  2,
+                                                           "max":  2
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Master",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  3,
+                                                       "max":  3
+                                                   },
+                                      "wikiItem":  "Painting"
+                                  }
+                   },
+                   {
+                       "profession":  "Fisherman",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  20,
+                                                           "max":  20
+                                                       },
+                                          "wikiItem":  "String"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Fisherman",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  10,
+                                                           "max":  10
+                                                       },
+                                          "wikiItem":  "Coal"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Fisherman",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  3,
+                                                           "max":  3
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Bucket of Cod"
+                                  }
+                   },
+                   {
+                       "profession":  "Fisherman",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  6,
+                                                           "max":  6
+                                                       },
+                                          "wikiItem":  "Raw Cod"
+                                      },
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  6,
+                                                       "max":  6
+                                                   },
+                                      "wikiItem":  "Cooked Cod"
+                                  }
+                   },
+                   {
+                       "profession":  "Fisherman",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  15,
+                                                           "max":  15
+                                                       },
+                                          "wikiItem":  "Raw Cod"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Fisherman",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  2,
+                                                           "max":  2
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Campfire"
+                                  }
+                   },
+                   {
+                       "profession":  "Fisherman",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  6,
+                                                           "max":  6
+                                                       },
+                                          "wikiItem":  "Raw Salmon"
+                                      },
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  6,
+                                                       "max":  6
+                                                   },
+                                      "wikiItem":  "Cooked Salmon"
+                                  }
+                   },
+                   {
+                       "profession":  "Fisherman",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  13,
+                                                           "max":  13
+                                                       },
+                                          "wikiItem":  "Raw Salmon"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Fisherman",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  8,
+                                                           "max":  22
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Enchanted Fishing Rod"
+                                  }
+                   },
+                   {
+                       "profession":  "Fisherman",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  6,
+                                                           "max":  6
+                                                       },
+                                          "wikiItem":  "Tropical Fish (item)"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Fisherman",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  4,
+                                                           "max":  4
+                                                       },
+                                          "wikiItem":  "Pufferfish (item)"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Master",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Fisherman",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Boat"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Master",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Armorer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  15,
+                                                           "max":  15
+                                                       },
+                                          "wikiItem":  "Coal"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Armorer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  5,
+                                                           "max":  5
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Iron Helmet"
+                                  }
+                   },
+                   {
+                       "profession":  "Armorer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  9,
+                                                           "max":  9
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Iron Chestplate"
+                                  }
+                   },
+                   {
+                       "profession":  "Armorer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  7,
+                                                           "max":  7
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Iron Leggings"
+                                  }
+                   },
+                   {
+                       "profession":  "Armorer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  4,
+                                                           "max":  4
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Iron Boots"
+                                  }
+                   },
+                   {
+                       "profession":  "Armorer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  4,
+                                                           "max":  4
+                                                       },
+                                          "wikiItem":  "Iron Ingot"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Armorer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  36,
+                                                           "max":  36
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Bell"
+                                  }
+                   },
+                   {
+                       "profession":  "Armorer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  3,
+                                                           "max":  3
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Chainmail Leggings"
+                                  }
+                   },
+                   {
+                       "profession":  "Armorer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Chainmail Boots"
+                                  }
+                   },
+                   {
+                       "profession":  "Armorer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Lava Bucket"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Armorer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Diamond"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Armorer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Chainmail Helmet"
+                                  }
+                   },
+                   {
+                       "profession":  "Armorer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  4,
+                                                           "max":  4
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Chainmail Chestplate"
+                                  }
+                   },
+                   {
+                       "profession":  "Armorer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  5,
+                                                           "max":  5
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Shield"
+                                  }
+                   },
+                   {
+                       "profession":  "Armorer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  19,
+                                                           "max":  33
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Enchanted Diamond Leggings"
+                                  }
+                   },
+                   {
+                       "profession":  "Armorer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  13,
+                                                           "max":  27
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Enchanted Diamond Boots"
+                                  }
+                   },
+                   {
+                       "profession":  "Armorer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  13,
+                                                           "max":  27
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Master",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Enchanted Diamond Helmet"
+                                  }
+                   },
+                   {
+                       "profession":  "Armorer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  21,
+                                                           "max":  35
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Master",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Enchanted Diamond Chestplate"
+                                  }
+                   },
+                   {
+                       "profession":  "Leatherworker",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  6,
+                                                           "max":  6
+                                                       },
+                                          "wikiItem":  "Leather"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Leatherworker",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  3,
+                                                           "max":  3
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Leather Pants"
+                                  }
+                   },
+                   {
+                       "profession":  "Leatherworker",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  7,
+                                                           "max":  7
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Leather Tunic"
+                                  }
+                   },
+                   {
+                       "profession":  "Leatherworker",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  26,
+                                                           "max":  26
+                                                       },
+                                          "wikiItem":  "Flint"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Leatherworker",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  5,
+                                                           "max":  5
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Leather Cap"
+                                  }
+                   },
+                   {
+                       "profession":  "Leatherworker",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  4,
+                                                           "max":  4
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Leather Boots"
+                                  }
+                   },
+                   {
+                       "profession":  "Leatherworker",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  9,
+                                                           "max":  9
+                                                       },
+                                          "wikiItem":  "Rabbit Hide"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Leatherworker",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  7,
+                                                           "max":  7
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Leather Tunic"
+                                  }
+                   },
+                   {
+                       "profession":  "Leatherworker",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  4,
+                                                           "max":  4
+                                                       },
+                                          "wikiItem":  "Turtle Scute"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Leatherworker",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  6,
+                                                           "max":  6
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Leather Horse Armor"
+                                  }
+                   },
+                   {
+                       "profession":  "Leatherworker",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  5,
+                                                           "max":  5
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Master",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Leather Cap"
+                                  }
+                   },
+                   {
+                       "profession":  "Leatherworker",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  6,
+                                                           "max":  6
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Master",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Saddle"
+                                  }
+                   },
+                   {
+                       "profession":  "Cartographer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  24,
+                                                           "max":  24
+                                                       },
+                                          "wikiItem":  "Paper"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Cartographer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  7,
+                                                           "max":  7
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Empty Map"
+                                  }
+                   },
+                   {
+                       "profession":  "Cartographer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  11,
+                                                           "max":  11
+                                                       },
+                                          "wikiItem":  "Glass Pane"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Cartographer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  8,
+                                                           "max":  8
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      },
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Compass"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Village Map"
+                                  }
+                   },
+                   {
+                       "profession":  "Cartographer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Compass"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Cartographer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  13,
+                                                           "max":  13
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      },
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Compass"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Ocean Monument Map"
+                                  }
+                   },
+                   {
+                       "profession":  "Cartographer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  12,
+                                                           "max":  12
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      },
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Compass"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Buried Trial Chambers Map"
+                                  }
+                   },
+                   {
+                       "profession":  "Cartographer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  7,
+                                                           "max":  7
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Item Frame"
+                                  }
+                   },
+                   {
+                       "profession":  "Cartographer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  3,
+                                                           "max":  3
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Banner"
+                                  }
+                   },
+                   {
+                       "profession":  "Cartographer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  8,
+                                                           "max":  8
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Master",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Globe Banner Pattern"
+                                  }
+                   },
+                   {
+                       "profession":  "Cartographer",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  14,
+                                                           "max":  14
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      },
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Compass"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Master",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Woodland Mansion Map"
+                                  }
+                   },
+                   {
+                       "profession":  "Mason",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  10,
+                                                           "max":  10
+                                                       },
+                                          "wikiItem":  "Clay Ball"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Mason",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  10,
+                                                       "max":  10
+                                                   },
+                                      "wikiItem":  "Brick"
+                                  }
+                   },
+                   {
+                       "profession":  "Mason",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  20,
+                                                           "max":  20
+                                                       },
+                                          "wikiItem":  "Stone"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Mason",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  4,
+                                                       "max":  4
+                                                   },
+                                      "wikiItem":  "Chiseled Stone Bricks"
+                                  }
+                   },
+                   {
+                       "profession":  "Mason",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  16,
+                                                           "max":  16
+                                                       },
+                                          "wikiItem":  "Granite"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Mason",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  16,
+                                                           "max":  16
+                                                       },
+                                          "wikiItem":  "Andesite"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Mason",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  16,
+                                                           "max":  16
+                                                       },
+                                          "wikiItem":  "Diorite"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Mason",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  4,
+                                                       "max":  4
+                                                   },
+                                      "wikiItem":  "Dripstone Block"
+                                  }
+                   },
+                   {
+                       "profession":  "Mason",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  4,
+                                                       "max":  4
+                                                   },
+                                      "wikiItem":  "Polished Andesite"
+                                  }
+                   },
+                   {
+                       "profession":  "Mason",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  4,
+                                                       "max":  4
+                                                   },
+                                      "wikiItem":  "Polished Diorite"
+                                  }
+                   },
+                   {
+                       "profession":  "Mason",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  4,
+                                                       "max":  4
+                                                   },
+                                      "wikiItem":  "Polished Granite"
+                                  }
+                   },
+                   {
+                       "profession":  "Mason",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  12,
+                                                           "max":  12
+                                                       },
+                                          "wikiItem":  "Nether Quartz"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Mason",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Any color Stained Terracotta"
+                                  }
+                   },
+                   {
+                       "profession":  "Mason",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Any color Glazed Terracotta"
+                                  }
+                   },
+                   {
+                       "profession":  "Mason",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Master",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Quartz Pillar"
+                                  }
+                   },
+                   {
+                       "profession":  "Mason",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Master",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Block of Quartz"
+                                  }
+                   },
+                   {
+                       "profession":  "Toolsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  15,
+                                                           "max":  15
+                                                       },
+                                          "wikiItem":  "Coal"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Toolsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Stone Axe"
+                                  }
+                   },
+                   {
+                       "profession":  "Toolsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Stone Shovel"
+                                  }
+                   },
+                   {
+                       "profession":  "Toolsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Stone Pickaxe"
+                                  }
+                   },
+                   {
+                       "profession":  "Toolsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Stone Hoe"
+                                  }
+                   },
+                   {
+                       "profession":  "Toolsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  4,
+                                                           "max":  4
+                                                       },
+                                          "wikiItem":  "Iron Ingot"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Toolsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  36,
+                                                           "max":  36
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Bell"
+                                  }
+                   },
+                   {
+                       "profession":  "Toolsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  30,
+                                                           "max":  30
+                                                       },
+                                          "wikiItem":  "Flint"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Toolsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  6,
+                                                           "max":  20
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Enchanted Iron Axe"
+                                  }
+                   },
+                   {
+                       "profession":  "Toolsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  7,
+                                                           "max":  21
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Enchanted Iron Shovel"
+                                  }
+                   },
+                   {
+                       "profession":  "Toolsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  8,
+                                                           "max":  22
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Enchanted Iron Pickaxe"
+                                  }
+                   },
+                   {
+                       "profession":  "Toolsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  4,
+                                                           "max":  4
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Diamond Hoe"
+                                  }
+                   },
+                   {
+                       "profession":  "Toolsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Diamond"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Toolsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  17,
+                                                           "max":  31
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Enchanted Diamond Axe"
+                                  }
+                   },
+                   {
+                       "profession":  "Toolsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  10,
+                                                           "max":  24
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Enchanted Diamond Shovel"
+                                  }
+                   },
+                   {
+                       "profession":  "Toolsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  18,
+                                                           "max":  32
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Master",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Enchanted Diamond Pickaxe"
+                                  }
+                   },
+                   {
+                       "profession":  "Weaponsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  15,
+                                                           "max":  15
+                                                       },
+                                          "wikiItem":  "Coal"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Weaponsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  3,
+                                                           "max":  3
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Iron Axe"
+                                  }
+                   },
+                   {
+                       "profession":  "Weaponsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  7,
+                                                           "max":  21
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Novice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Enchanted Iron Sword"
+                                  }
+                   },
+                   {
+                       "profession":  "Weaponsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  4,
+                                                           "max":  4
+                                                       },
+                                          "wikiItem":  "Iron Ingot"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Weaponsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  36,
+                                                           "max":  36
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Apprentice",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Bell"
+                                  }
+                   },
+                   {
+                       "profession":  "Weaponsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  24,
+                                                           "max":  24
+                                                       },
+                                          "wikiItem":  "Flint"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Journeyman",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Weaponsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  1,
+                                                           "max":  1
+                                                       },
+                                          "wikiItem":  "Diamond"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.05,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Emerald"
+                                  }
+                   },
+                   {
+                       "profession":  "Weaponsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  17,
+                                                           "max":  31
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Expert",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Enchanted Diamond Axe"
+                                  }
+                   },
+                   {
+                       "profession":  "Weaponsmith",
+                       "inputs":  [
+                                      {
+                                          "quantity":  {
+                                                           "min":  13,
+                                                           "max":  27
+                                                       },
+                                          "wikiItem":  "Emerald"
+                                      }
+                                  ],
+                       "priceMultiplier":  0.2,
+                       "level":  "Master",
+                       "output":  {
+                                      "quantity":  {
+                                                       "min":  1,
+                                                       "max":  1
+                                                   },
+                                      "wikiItem":  "Enchanted Diamond Sword"
+                                  }
+                   }
+               ],
+    "retrieved":  "2026-12-04",
+    "edition":  "Java Edition",
+    "scope":  "Standard villager trades only; excludes Wandering Trader and Villager Trade Rebalance experimental offers.",
+    "attribution":  "Minecraft Wiki contributors",
+    "schemaVersion":  1
+}
