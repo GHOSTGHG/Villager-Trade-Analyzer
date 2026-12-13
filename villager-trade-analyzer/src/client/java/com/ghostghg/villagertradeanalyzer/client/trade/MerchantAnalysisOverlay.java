@@ -28,7 +28,7 @@ public final class MerchantAnalysisOverlay {
 	private static final int PANEL_SCREEN_MARGIN = 6;
 	private static final int PANEL_TO_SCREEN_GAP = 10;
 	private static final int PANEL_PADDING = 8;
-	private static final int CARD_GAP = 5;
+	private static final int CARD_GAP = 0;
 	private static final int CARD_RADIUS = 7;
 	private static final int CARD_HEADER_HEIGHT = 22;
 	private static final int LINE_GAP = 2;
@@ -274,6 +274,7 @@ public final class MerchantAnalysisOverlay {
 
 	private static Badge badgeFor(TradeOfferSnapshot.PriceRating rating) {
 		return switch (rating) {
+			case PERFECT -> new Badge("PERFECT PRICE", GOOD_TEXT, GOOD_PILL);
 			case GOOD -> new Badge("GOOD DEAL", GOOD_TEXT, GOOD_PILL);
 			case NORMAL -> new Badge("FAIR PRICE", NORMAL_TEXT, NORMAL_PILL);
 			case BAD -> new Badge("EXPENSIVE", BAD_TEXT, BAD_PILL);
@@ -282,6 +283,7 @@ public final class MerchantAnalysisOverlay {
 
 	private static Badge compactBadgeFor(TradeOfferSnapshot.PriceRating rating) {
 		return switch (rating) {
+			case PERFECT -> new Badge("PERFECT", GOOD_TEXT, GOOD_PILL);
 			case GOOD -> new Badge("GOOD", GOOD_TEXT, GOOD_PILL);
 			case NORMAL -> new Badge("FAIR", NORMAL_TEXT, NORMAL_PILL);
 			case BAD -> new Badge("HIGH", BAD_TEXT, BAD_PILL);
@@ -290,6 +292,7 @@ public final class MerchantAnalysisOverlay {
 
 	private static int colorFor(TradeOfferSnapshot.PriceRating rating) {
 		return switch (rating) {
+			case PERFECT -> GOOD_TEXT;
 			case GOOD -> GOOD_TEXT;
 			case NORMAL -> NORMAL_TEXT;
 			case BAD -> BAD_TEXT;
@@ -371,7 +374,7 @@ public final class MerchantAnalysisOverlay {
 			int targetY,
 			int tipX
 	) {
-		int pointerHalfHeight = 6;
+		int pointerHalfHeight = 7;
 		int pointerY = clamp(targetY, panelY + 14, panelY + panelHeight - 14);
 		int pointerBase = panelRight - 1;
 		int pointerWidth = Math.max(0, tipX - pointerBase);
@@ -382,15 +385,13 @@ public final class MerchantAnalysisOverlay {
 				continue;
 			}
 			graphics.fill(pointerBase, pointerY + offsetY, pointerBase + rowWidth, pointerY + offsetY + 1, CARD_BORDER);
-			if (rowWidth > 2) {
-				graphics.fill(
-						pointerBase + 1,
-						pointerY + offsetY,
-						pointerBase + rowWidth - 1,
-						pointerY + offsetY + 1,
-						OUTER_BACKGROUND
-				);
-			}
+			graphics.fill(
+					pointerBase + 1,
+					pointerY + offsetY,
+					pointerBase + rowWidth - 1,
+					pointerY + offsetY + 1,
+					OUTER_BACKGROUND
+			);
 		}
 	}
 

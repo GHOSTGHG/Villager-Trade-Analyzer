@@ -39,4 +39,4 @@
 - [ ] Funktionen testen und Fehler beheben
 - [ ] Minecraft 26.2 unterstützen
 - [ ] Mod für andere Spieler veröffentlichen
-
+    

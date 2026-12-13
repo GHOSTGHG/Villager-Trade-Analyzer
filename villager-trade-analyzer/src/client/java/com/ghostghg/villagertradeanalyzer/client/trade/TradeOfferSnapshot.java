@@ -89,11 +89,15 @@ public record TradeOfferSnapshot(
 	public enum PriceRating {
 		BAD("bad"),
 		NORMAL("normal"),
-		GOOD("good");
+		GOOD("good"),
+		PERFECT("perfect");
 
 		public static PriceRating forPrice(int price, VanillaTradePriceMatcher.PriceRange range) {
 			if (range.minimum() == range.maximum()) {
 				return NORMAL;
+			}
+			if (price == range.minimum()) {
+				return PERFECT;
 			}
 
 			int rangeWidth = range.maximum() - range.minimum();
