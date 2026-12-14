@@ -92,4 +92,4 @@ Zusammensetzung und ein konkreter Restock-Zeitpunkt sind nicht im Client verfüg
 
 ## Lizenz
 
-CC0-1.0 (siehe `LICENSE`).
+MIT-License (siehe `LICENSE`).
