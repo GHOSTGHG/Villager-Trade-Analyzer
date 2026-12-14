@@ -1,3 +1,7 @@
+## Links
+[![Available on GitHub](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/github_vector.svg)](https://github.com/GHOSTGHG/Villager-Trade-Analyzer)
+[![Available on Modrinth](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg)](https://modrinth.com/mod/villiger-trade-analyser)
+
 # Villager Trade Analyzer
 
 Eine Fabric-Mod für Minecraft Java Edition 26.3. Sie erkennt Handelsfenster,
@@ -94,7 +98,3 @@ Zusammensetzung und ein konkreter Restock-Zeitpunkt sind nicht im Client verfüg
 
 MIT-License (siehe `LICENSE`).
 
-
-## Links
-[![Available on GitHub](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/github_vector.svg)](https://github.com/GHOSTGHG/Villager-Trade-Analyzer)
-[![Available on Modrinth](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg)](https://modrinth.com/mod/villiger-trade-analyser)
