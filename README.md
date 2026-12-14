@@ -1,13 +1,13 @@
-## Links
-[![Available on GitHub](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/github_vector.svg)](https://github.com/GHOSTGHG/Villager-Trade-Analyzer)
-[![Available on Modrinth](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg)](https://modrinth.com/mod/villiger-trade-analyser)
-
 # Villager Trade Analyzer
 
 Eine Fabric-Mod für Minecraft Java Edition 26.3. Sie erkennt Handelsfenster,
 liest Angebote aus und ordnet eindeutige Angebote den Referenzdaten der Minecraft
 Wiki zu und vergleicht ihre aktuellen Eingabemengen mit den Wiki-Grundpreisbereichen.
 Sie bewertet den unveränderten Grundpreis als schlecht, normal oder gut.
+
+## Links
+[![Available on GitHub](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/github_vector.svg)](https://github.com/GHOSTGHG/Villager-Trade-Analyzer)
+[![Available on Modrinth](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg)](https://modrinth.com/mod/villiger-trade-analyser)
 
 ## Voraussetzungen
 
