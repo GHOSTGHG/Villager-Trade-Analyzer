@@ -57,10 +57,7 @@ public final class MerchantAnalysisOverlay {
 
 	private static void render(
 			Screen screen,
-			GuiGraphicsExtractor graphics,
-			int mouseX,
-			int mouseY,
-			float tickDelta
+			GuiGraphicsExtractor graphics
 	) {
 		if (!(screen instanceof MerchantScreen merchantScreen)) {
 			return;
@@ -106,7 +103,8 @@ public final class MerchantAnalysisOverlay {
 			return;
 		}
 
-		int visibleRow = selectedIndex - accessor.villagerTradeAnalyzer$getScrollOffset();
+		int scrollOffset = (int) Math.round(accessor.villagerTradeAnalyzer$getTradeArea().getScrollAmount() / 20.0);
+		int visibleRow = selectedIndex - scrollOffset;
 		visibleRow = Math.max(0, Math.min(6, visibleRow));
 		int selectedTradeY = layoutAccessor.villagerTradeAnalyzer$getTopPos() + 28 + visibleRow * 20;
 		int panelY = clamp(
